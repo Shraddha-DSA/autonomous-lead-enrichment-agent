@@ -1,4 +1,4 @@
-# Autonomous Lead Enrichment Agent (Gemini)
+# Autonomous Lead Enrichment Agent
 
 Takes company domains, browses their sites with headless Chromium, and returns a 2-sentence overview,
 ICP, public emails, leadership with LinkedIn URLs, a confidence score, and token/cost metrics.
