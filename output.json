@@ -1,0 +1,172 @@
+[
+  {
+    "domain": "postman.com",
+    "status": "success",
+    "pages_crawled": [
+      "https://www.postman.com",
+      "https://www.postman.com/company/about-postman",
+      "https://www.postman.com/company/contact-us",
+      "https://www.postman.com/pricing",
+      "https://privacy.postman.com/policies"
+    ],
+    "intelligence": {
+      "company_name": "Postman, Inc.",
+      "company_overview": "Postman provides a comprehensive API platform that simplifies each step of the API lifecycle and streamlines collaboration. It offers tools and agent stacks for building, testing, securing, and managing APIs at scale.",
+      "target_audience_icp": "Developers, engineering teams, and enterprises building, testing, and managing APIs and AI agents.",
+      "contact_points": [
+        "experts@verasafe.com",
+        "help@postman.com",
+        "info-jp@postman.com",
+        "info@postman.com",
+        "privacy@postman.com"
+      ],
+      "key_leadership": [
+        {
+          "name": "Abhinav Asthana",
+          "role": "CEO and Co-Founder",
+          "linkedin_url": "https://linkedin.com/in/abhinavasthana",
+          "source": "website",
+          "evidence_url": "https://www.postman.com/company/about-postman"
+        },
+        {
+          "name": "Ankit Sobti",
+          "role": "Co-Founder",
+          "linkedin_url": "https://linkedin.com/in/ankit-sobti",
+          "source": "website",
+          "evidence_url": "https://www.postman.com/company/about-postman"
+        },
+        {
+          "name": "Abhijit Kane",
+          "role": "Co-Founder",
+          "linkedin_url": "https://linkedin.com/in/abhijitkane",
+          "source": "website",
+          "evidence_url": "https://www.postman.com/company/about-postman"
+        }
+      ],
+      "data_confidence_score": 0.98
+    },
+    "cost_metrics": {
+      "model": "gemini-3.5-flash-lite",
+      "llm_calls": 2,
+      "prompt_tokens": 5932,
+      "cached_tokens": 0,
+      "output_tokens": 238,
+      "total_tokens": 6170,
+      "search_queries": 3,
+      "estimated_llm_cost_usd": 0.002375,
+      "estimated_search_cost_usd": 0.0
+    },
+    "errors": [],
+    "duration_s": 39.5
+  },
+  {
+    "domain": "supabase.com",
+    "status": "success",
+    "pages_crawled": [
+      "https://supabase.com",
+      "https://supabase.com/company",
+      "https://supabase.com/contact-us",
+      "https://supabase.com/pricing",
+      "https://supabase.com/privacy"
+    ],
+    "intelligence": {
+      "company_name": "Supabase",
+      "company_overview": "Supabase provides an open-source Postgres development platform that helps developers build applications with features like databases, authentication, and file storage. The company offers tools to scale software efficiently from weekend projects to millions of users.",
+      "target_audience_icp": "Developers, engineering teams, and startups building web and mobile applications using Postgres databases.",
+      "contact_points": [
+        "abuse@supabase.com",
+        "help-events@supabase.com",
+        "legal@supabase.com",
+        "privacy@supabase.com",
+        "security@supabase.com"
+      ],
+      "key_leadership": [
+        {
+          "name": "Tracy Lane",
+          "role": "General Counsel",
+          "linkedin_url": "https://linkedin.com/in/tracy-lane-5baa7023",
+          "source": "website",
+          "evidence_url": "https://supabase.com/contact-us"
+        },
+        {
+          "name": "Paul Copplestone",
+          "role": "Co-Founder",
+          "linkedin_url": "https://linkedin.com/in/paulcopplestone",
+          "source": "website",
+          "evidence_url": "https://supabase.com/company"
+        },
+        {
+          "name": "Ant Wilson",
+          "role": "Co-Founder",
+          "linkedin_url": "https://linkedin.com/in/ant-wilson-46179937",
+          "source": "website",
+          "evidence_url": "https://supabase.com/company"
+        }
+      ],
+      "data_confidence_score": 0.96
+    },
+    "cost_metrics": {
+      "model": "gemini-3.5-flash-lite",
+      "llm_calls": 2,
+      "prompt_tokens": 6782,
+      "cached_tokens": 0,
+      "output_tokens": 232,
+      "total_tokens": 7014,
+      "search_queries": 3,
+      "estimated_llm_cost_usd": 0.002615,
+      "estimated_search_cost_usd": 0.0
+    },
+    "errors": [],
+    "duration_s": 31.6
+  },
+  {
+    "domain": "vapi.ai",
+    "status": "success",
+    "pages_crawled": [
+      "https://vapi.ai",
+      "https://vapi.ai/pricing",
+      "https://vapi.ai/privacy",
+      "https://vapi.ai/careers",
+      "https://vapi.ai/brand"
+    ],
+    "intelligence": {
+      "company_name": "Vapi",
+      "company_overview": "Vapi provides a unified platform for building, deploying, and monitoring advanced voice AI agents at enterprise scale. The company handles the infrastructure, orchestration, and integrations so businesses can rapidly go from prompt to production.",
+      "target_audience_icp": "Developers, engineering teams, and enterprise organizations looking to build and scale voice AI agents.",
+      "contact_points": [
+        "support@vapi.ai",
+        "team@vapi.ai"
+      ],
+      "key_leadership": [
+        {
+          "name": "Nikhil Gupta",
+          "role": "Founder, CTO",
+          "linkedin_url": null,
+          "source": "search",
+          "evidence_url": "https://scalelist.com/ceo/nikhil-gupta-email-phone-number"
+        },
+        {
+          "name": "Jordan Dearsley",
+          "role": "Founder & CEO",
+          "linkedin_url": null,
+          "source": "search",
+          "evidence_url": "https://scalelist.com/ceo/nikhil-gupta-email-phone-number"
+        }
+      ],
+      "data_confidence_score": 0.77
+    },
+    "cost_metrics": {
+      "model": "gemini-3.5-flash-lite",
+      "llm_calls": 4,
+      "prompt_tokens": 6805,
+      "cached_tokens": 0,
+      "output_tokens": 251,
+      "total_tokens": 7056,
+      "search_queries": 3,
+      "estimated_llm_cost_usd": 0.002669,
+      "estimated_search_cost_usd": 0.0
+    },
+    "errors": [],
+    "duration_s": 32.4
+  }
+]
